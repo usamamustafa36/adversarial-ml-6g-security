@@ -1,0 +1,23 @@
+# Personal / thesis documents
+*.docx
+*.pptx
+*.odt
+*.~lock.*
+*.pdf
+TH1_*
+thesis/
+Proposal*
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Large pickle result files (regenerate via main.py)
+*.pkl
+
+# Generated plots (regenerated on run)
+*.png
+run_output.log
